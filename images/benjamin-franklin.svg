@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 260" font-family="Helvetica, Arial, sans-serif">
+  <rect width="700" height="260" rx="14" fill="#fff6e5"/>
+  <text x="350" y="38" font-size="20" text-anchor="middle" fill="#333">Hiệu ứng Benjamin Franklin</text>
+  <g transform="translate(60,70)">
+    <rect width="170" height="110" rx="10" fill="#fff" stroke="#c99a2e" stroke-width="3"/>
+    <text x="85" y="45" font-size="34" text-anchor="middle">🤝</text>
+    <text x="85" y="80" font-size="16" text-anchor="middle" fill="#333">Bạn giúp người</text>
+    <text x="85" y="100" font-size="16" text-anchor="middle" fill="#333">mình chưa ưa</text>
+  </g>
+  <text x="270" y="135" font-size="34" text-anchor="middle" fill="#555">→</text>
+  <g transform="translate(310,70)">
+    <rect width="170" height="110" rx="10" fill="#fff" stroke="#c99a2e" stroke-width="3"/>
+    <text x="85" y="45" font-size="34" text-anchor="middle">🧠</text>
+    <text x="85" y="80" font-size="16" text-anchor="middle" fill="#333">"Mình giúp họ,</text>
+    <text x="85" y="100" font-size="16" text-anchor="middle" fill="#333">chắc họ cũng ổn"</text>
+  </g>
+  <text x="510" y="135" font-size="34" text-anchor="middle" fill="#555">→</text>
+  <g transform="translate(540,70)">
+    <rect width="110" height="110" rx="10" fill="#fff" stroke="#2e8b57" stroke-width="3"/>
+    <text x="55" y="55" font-size="38" text-anchor="middle">🙂</text>
+    <text x="55" y="90" font-size="15" text-anchor="middle" fill="#2e8b57">Bắt đầu mến</text>
+  </g>
+  <text x="350" y="235" font-size="15" text-anchor="middle" fill="#8a6d1d">Làm điều tốt cho ai đó khiến ta thích họ hơn, chứ không chỉ ngược lại.</text>
+</svg>

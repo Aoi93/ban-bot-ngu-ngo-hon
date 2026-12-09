@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 260" font-family="Helvetica, Arial, sans-serif">
+  <rect width="700" height="260" rx="14" fill="#eaf4fb"/>
+  <text x="350" y="36" font-size="20" text-anchor="middle" fill="#333">Tim đập nhanh: vì sợ độ cao hay vì người đối diện?</text>
+  <path d="M60,120 Q350,60 640,120" stroke="#8a6d4b" stroke-width="6" fill="none"/>
+  <path d="M60,135 Q350,75 640,135" stroke="#8a6d4b" stroke-width="3" fill="none" stroke-dasharray="6 6"/>
+  <g stroke="#8a6d4b" stroke-width="2">
+    <line x1="150" y1="108" x2="150" y2="126"/><line x1="250" y1="95" x2="250" y2="113"/>
+    <line x1="350" y1="90" x2="350" y2="108"/><line x1="450" y1="95" x2="450" y2="113"/>
+    <line x1="550" y1="108" x2="550" y2="126"/>
+  </g>
+  <text x="350" y="175" font-size="40" text-anchor="middle">😳❤️</text>
+  <text x="350" y="215" font-size="16" text-anchor="middle" fill="#333">Não nhầm cảm giác hồi hộp vì cây cầu thành cảm giác rung động.</text>
+  <text x="350" y="240" font-size="13" text-anchor="middle" fill="#777">(Dựa trên nghiên cứu cây cầu treo của Dutton và Aron, 1974)</text>
+</svg>

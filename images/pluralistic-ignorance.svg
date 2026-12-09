@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 260" font-family="Helvetica, Arial, sans-serif">
+  <rect width="700" height="260" rx="14" fill="#f4f0fb"/>
+  <text x="350" y="34" font-size="20" text-anchor="middle" fill="#333">Giảng viên: "Cả lớp đã hiểu chưa?"</text>
+  <g font-size="34" text-anchor="middle">
+    <text x="100" y="110">😕</text><text x="210" y="110">😕</text><text x="320" y="110">😕</text>
+    <text x="430" y="110">😕</text><text x="540" y="110">😕</text><text x="640" y="110">😕</text>
+  </g>
+  <g font-size="14" text-anchor="middle" fill="#5b4a8a">
+    <text x="100" y="140">"Chắc chỉ</text><text x="100" y="158">mình chưa hiểu"</text>
+    <text x="210" y="140">"Chắc chỉ</text><text x="210" y="158">mình chưa hiểu"</text>
+    <text x="320" y="140">"Chắc chỉ</text><text x="320" y="158">mình chưa hiểu"</text>
+    <text x="430" y="140">"Chắc chỉ</text><text x="430" y="158">mình chưa hiểu"</text>
+    <text x="540" y="140">"Chắc chỉ</text><text x="540" y="158">mình chưa hiểu"</text>
+    <text x="640" y="140">"Chắc chỉ</text><text x="640" y="158">mình chưa hiểu"</text>
+  </g>
+  <text x="350" y="205" font-size="20" text-anchor="middle" fill="#333">...Cả lớp im lặng.</text>
+  <text x="350" y="238" font-size="15" text-anchor="middle" fill="#5b4a8a">Ai cũng nghi ngờ trong lòng, và ai cũng tưởng mình là người duy nhất.</text>
+</svg>

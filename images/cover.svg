@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="300" rx="16" fill="#12372a"/>
+  <g transform="translate(120,150)">
+    <ellipse cx="0" cy="0" rx="85" ry="70" fill="#f4d58d"/>
+    <path d="M-40,-60 C-10,-30 -10,30 -40,60 M10,-68 C40,-30 40,30 10,68 M-80,-10 C-50,0 -50,10 -80,20 M80,-10 C50,0 50,10 80,20" stroke="#c99a2e" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M-30,10 Q0,40 30,10" stroke="#12372a" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <circle cx="-25" cy="-12" r="6" fill="#12372a"/><circle cx="25" cy="-12" r="6" fill="#12372a"/>
+  </g>
+  <text x="250" y="115" font-size="22" fill="#9fd8bf">Phần 2</text>
+  <text x="250" y="160" font-size="38" fill="#ffffff" font-weight="bold">Bạn Bớt Ngu Ngơ</text>
+  <text x="250" y="205" font-size="38" fill="#ffffff" font-weight="bold">Hơn Rồi Đấy</text>
+  <text x="250" y="245" font-size="20" fill="#9fd8bf">Cách qua mặt chính bộ não của mình</text>
+</svg>
